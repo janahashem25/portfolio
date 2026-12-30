@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jana Hashem portfolio</title>
+<meta name="claude:search" content="Developer portfolio of Jana Hashem with two software case studies: AureliaERP, a jewelry point of sale and accounting system, and AI Developer Workspace, a platform where people approve the work of AI agents. Visitors browse product screenshots, read how each system works and open the source on GitHub. Garnet red and blush pages with large screenshots. Personal website, CV site, project showcase.">
+<meta name="description" content="Jana Hashem builds full-stack business software with React, TypeScript and .NET.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--garnet:#4d0c22;--deep:#36071a;--blush:#ffe7e1;--rose:#ff9d8a;--ink:#2a0713;--white:#fff;--night:#10141d;--line:#e9c3bb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--garnet);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,18px)}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-.025em;font-weight:700}
+h2{font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;font-weight:700}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+.lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;max-width:36em}
+
+/* first screen */
+header{background:var(--garnet);color:var(--blush);overflow:hidden}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 28px;padding-block:18px}
+nav b{font-size:18px}
+nav div{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(28px,4vw,56px) clamp(48px,6vw,88px)}
+.hero h1{color:var(--white)}
+.hero .lead{margin-top:20px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--rose);color:var(--deep)}
+.btn:hover{background:#ffb3a3}
+.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.alt:hover{background:#ffffff1c}
+.stage{position:relative;margin-right:min(-5vw,calc((1240px - 100vw)/2))}
+.stage a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 24px 50px #1d020c99}
+.stage a+a{width:58%;margin:-19% 0 0 -7%;position:relative}
+
+/* case studies */
+section{padding-block:clamp(56px,7vw,104px)}
+#aurelia{background:var(--blush)}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(28px,6vw,96px);align-items:end}
+.top .lead{margin-top:18px}
+dl{display:grid;gap:12px;font-size:16px}
+dt{font-weight:700}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(32px,4vw,52px)}
+.tabs button{font:600 16px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;border:0;border-radius:8px;background:#fff9;color:var(--ink);cursor:pointer}
+.tabs button:hover{background:var(--white)}
+.tabs button[aria-pressed=true]{background:var(--garnet);color:var(--white)}
+.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:16px;border-radius:12px;scrollbar-width:none;background:var(--deep)}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:0 0 100%;scroll-snap-align:start}
+.reel img{width:100%;aspect-ratio:1366/854;object-fit:cover;object-position:top}
+.reel figcaption{color:var(--blush);padding:16px 22px 18px;font-size:16px}
+.note{font-size:15px;margin-top:12px;opacity:.8}
+
+.sale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px clamp(28px,5vw,80px);margin-top:clamp(44px,6vw,84px)}
+.sale h3,.build h3.big{font-size:clamp(26px,2.8vw,34px);line-height:1.12;letter-spacing:-.01em}
+.sale>div p{margin-top:14px;max-width:34em}
+.sale li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:2px solid var(--garnet)}
+.sale li:last-child{border-bottom:2px solid var(--garnet)}
+.sale li b{font-size:19px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px;margin-top:clamp(44px,6vw,72px)}
+.facts b{display:block;font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.03em;color:var(--garnet)}
+.facts span{display:block;margin-top:8px;max-width:15em}
+
+#aidw{background:var(--night);color:#d9deea}
+#aidw h2,#aidw h3,#aidw dt{color:var(--white)}
+#aidw .tabs button{background:#232a3a;color:#d9deea}
+#aidw .tabs button:hover{background:#303950}
+#aidw .tabs button[aria-pressed=true]{background:#7aa2f7;color:#0c1120}
+#aidw .reel{background:#1a202d}
+#aidw .reel figcaption{color:#d9deea}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:26px}
+.flow li{background:#1d2433;border-radius:10px;padding:16px;font-size:15px;line-height:1.45}
+.flow b{display:block;font-size:18px;color:var(--white);margin-bottom:4px}
+.flow .you{background:#7aa2f7;color:#0c1120}
+.flow .you b{color:#0c1120}
+.build{margin-top:clamp(44px,6vw,84px)}
+.build>p{margin-top:12px;max-width:42em}
+.bars{display:grid;gap:18px;margin-top:28px}
+.bars+p{margin-top:28px}
+.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px}
+.bars i{grid-column:1/-1;height:16px;border-radius:4px;background:#2a3246;overflow:hidden}
+.bars i::before{content:"";display:block;height:100%;width:var(--w);background:#73daa0}
+.bars b{color:var(--white)}
+
+footer{background:var(--garnet);color:var(--blush);padding-block:clamp(56px,7vw,96px) 40px}
+footer h2{color:var(--white)}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+.tools h3{color:var(--white);margin-bottom:6px}
+footer .go{margin-top:40px}
+
+@media(max-width:900px){
+ .hero,.top,.sale{grid-template-columns:minmax(0,1fr)}
+ .stage{margin-right:-5vw}
+ .stage a+a{margin:-14% 0 0 0}
+ .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .sale li,.tools{grid-template-columns:minmax(0,1fr)}
+ .reel figcaption{padding:14px 16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <nav aria-label="Main">
+   <b>Jana Hashem</b>
+   <div><a href="#aurelia">AureliaERP</a><a href="#aidw">AI Workspace</a><a href="#contact">Contact</a></div>
+  </nav>
+  <div class="hero">
+   <div>
+    <h1>I build business software, from database to screen.</h1>
+    <p class="lead">Full-stack work in React, TypeScript and .NET. Two projects here: a point of sale and accounting system for jewelers, and a workspace where people approve what AI agents do.</p>
+    <p class="go"><a class="btn" href="#aurelia">See the projects</a><a class="btn alt" href="https://github.com/janahashem25">GitHub</a></p>
+   </div>
+   <div class="stage">
+    <a href="#aurelia"><img src="img/aurelia-login.webp" width="1800" height="1125" alt="AureliaERP sign-in screen with a large gold brilliant-cut diamond"></a>
+    <a href="#aidw"><img src="img/aidw-tasks.webp" width="1366" height="850" alt="AI Developer Workspace task list with workflow progress"></a>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="aurelia">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h2>AureliaERP</h2>
+    <p class="lead">Point of sale, stock, repairs and accounting for jewelry shops, in English and Arabic. Prices follow the gold rate, and each piece is tracked by karat and weight.</p>
+   </div>
+   <dl>
+    <div><dt>Built with</dt><dd>React, TypeScript, Tailwind CSS, ASP.NET Core, Entity Framework Core, SQL Server</dd></div>
+    <div><dt>Source</dt><dd>Private repository</dd></div>
+   </dl>
+  </div>
+
+  <div class="tabs" data-for="reel-a" role="group" aria-label="AureliaERP screens"></div>
+  <div class="reel" id="reel-a" tabindex="0" aria-label="AureliaERP screenshots">
+   <figure data-t="Point of sale"><img src="img/aurelia-pos.webp" width="1800" height="1125" alt="Point of sale with a product grid and a payment summary totalling $1,360.30"><figcaption>The cashier picks pieces from live stock, splits the payment if needed, or puts the sale on hold.</figcaption></figure>
+   <figure data-t="Repairs"><img loading="lazy" src="img/aurelia-repairs.webp" width="1800" height="1125" alt="Repair board with columns from Received to Delivered"><figcaption>Repairs move across a board, from received to delivered. Customers’ own pieces never enter shop stock.</figcaption></figure>
+   <figure data-t="Stock"><img loading="lazy" src="img/aurelia-stock.webp" width="1800" height="1125" alt="Stock levels by warehouse with low stock and out of stock labels"><figcaption>Stock by warehouse, with reserved pieces and low-stock warnings.</figcaption></figure>
+   <figure data-t="Accounting"><img loading="lazy" src="img/aurelia-trial-balance.webp" width="1800" height="1125" alt="Trial balance listing accounts with debit and credit"><figcaption>The trial balance is built from the journal entries that sales, purchases and expenses post.</figcaption></figure>
+   <figure data-t="Arabic"><img loading="lazy" src="img/aurelia-dashboard-ar.webp" width="1800" height="1125" alt="Dashboard in Arabic, laid out right to left"><figcaption>The whole interface switches to Arabic and mirrors right to left.</figcaption></figure>
+   <figure data-t="Sign in"><img loading="lazy" src="img/aurelia-login.webp" width="1800" height="1125" alt="Sign-in screen with a gold brilliant-cut diamond"><figcaption>The diamond is drawn from a real brilliant-cut facet plan, and its light follows the pointer.</figcaption></figure>
+  </div>
+  <p class="note">Screenshots show sample data.</p>
+
+  <div class="sale">
+   <div>
+    <h3>One sale updates the whole shop</h3>
+    <p>A jeweler’s counter, safe and books have to agree. When a sale is completed, these records change together, or none of them do.</p>
+   </div>
+   <ol>
+    <li><b>Stock</b><span>The piece leaves inventory, so it cannot be sold twice.</span></li>
+    <li><b>Customer</b><span>Anything left unpaid goes on the customer’s account.</span></li>
+    <li><b>Ledger</b><span>A balanced journal entry is posted to the chart of accounts.</span></li>
+   </ol>
+  </div>
+
+  <div class="facts">
+   <p><b>503</b><span>accounts imported from the chart of accounts</span></p>
+   <p><b>100</b><span>separate permissions for staff access</span></p>
+   <p><b>6</b><span>staff roles, from cashier to accountant</span></p>
+   <p><b>2</b><span>languages, with full right-to-left layout</span></p>
+  </div>
+ </div>
+</section>
+
+<section id="aidw">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h2>AI Developer Workspace</h2>
+    <p class="lead">A platform where AI agents plan, code, test and review a .NET change, and a person approves each important step. Projects are kept apart by the database itself.</p>
+   </div>
+   <dl>
+    <div><dt>Built with</dt><dd>.NET 10, PostgreSQL with row-level security, Hangfire, SignalR, React, TypeScript, Ollama</dd></div>
+    <div><dt>Source</dt><dd><a href="https://github.com/janahashem25/aidw">github.com/janahashem25/aidw</a></dd></div>
+   </dl>
+  </div>
+
+  <div class="tabs" data-for="reel-b" role="group" aria-label="AI Developer Workspace screens"></div>
+  <div class="reel" id="reel-b" tabindex="0" aria-label="AI Developer Workspace screenshots">
+   <figure data-t="Tasks"><img loading="lazy" src="img/aidw-tasks.webp" width="1366" height="850" alt="Task list with the workflow progress of each task"><figcaption>Every task shows where it is in the workflow and what is waiting for a person.</figcaption></figure>
+   <figure data-t="Task details"><img loading="lazy" src="img/aidw-task-details.webp" width="1366" height="979" alt="One task with its attempts, tokens, cost and history"><figcaption>Attempts, tokens, cost and a full history for one task.</figcaption></figure>
+   <figure data-t="Code changes"><img loading="lazy" src="img/aidw-diff.webp" width="1366" height="1180" alt="Code changes proposed by a local model, shown as a diff"><figcaption>A diff proposed by a small local model. Nothing is applied: a person reads it first.</figcaption></figure>
+   <figure data-t="Code search"><img loading="lazy" src="img/aidw-search.webp" width="1366" height="900" alt="Code search results with file paths and line numbers"><figcaption>Search ranks files and counts the tokens they would cost as context for an agent.</figcaption></figure>
+  </div>
+  <p class="note">Screenshots show sample data.</p>
+
+  <div class="build">
+   <h3 class="big">Agents propose, a person decides</h3>
+   <ol class="flow">
+    <li><b>Plan</b>A local model lists the files and steps.</li>
+    <li class="you"><b>Approve</b>A person checks the plan.</li>
+    <li><b>Code</b>The model proposes a diff.</li>
+    <li class="you"><b>Approve</b>A person reads the diff.</li>
+    <li><b>Test, review</b>Simulated for now.</li>
+    <li><b>Publish</b>Simulated for now.</li>
+   </ol>
+  </div>
+
+  <div class="build">
+   <h3 class="big">Measured, including the misses</h3>
+   <p>Eight fixed tasks on the project’s own code, using qwen2.5-coder:3b on a computer without a GPU. A valid diff does not mean correct code, which is why the approvals exist.</p>
+   <div class="bars">
+    <div><span>Planner listed the right file</span><b>7 of 8</b><i style="--w:87.5%"></i></div>
+    <div><span>Right file after the plan was narrowed</span><b>8 of 8</b><i style="--w:100%"></i></div>
+    <div><span>Coder produced a valid diff</span><b>6 of 8</b><i style="--w:75%"></i></div>
+   </div>
+   <p>Another 41 tests try to cross from one project into another, through reads, writes, background jobs and live updates.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer id="contact">
+ <div class="wrap">
+  <h2>What I work with</h2>
+  <div class="tools">
+   <div><h3>Interfaces</h3><p>React, TypeScript, Tailwind CSS, Vite, Arabic and right-to-left layouts</p></div>
+   <div><h3>Services</h3><p>C#, ASP.NET Core, Entity Framework Core, SignalR, Hangfire</p></div>
+   <div><h3>Data and testing</h3><p>SQL Server, PostgreSQL, xUnit, Playwright</p></div>
+  </div>
+  <p class="go"><a class="btn" href="https://github.com/janahashem25">github.com/janahashem25</a></p>
+ </div>
+</footer>
+
+<script>
+{
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  for (const tabs of document.querySelectorAll('.tabs')) {
+    const reel = document.getElementById(tabs.dataset.for);
+    const shots = [...reel.children];
+    const show = (i) => reel.scrollTo({ left: shots[i].offsetLeft - shots[0].offsetLeft, behavior: calm ? 'auto' : 'smooth' });
+    const buttons = shots.map((shot, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = shot.dataset.t;
+      b.onclick = () => show(i);
+      tabs.append(b);
+      return b;
+    });
+    const current = () => Math.round(reel.scrollLeft / reel.clientWidth);
+    const mark = () => buttons.forEach((b, i) => b.setAttribute('aria-pressed', i === current()));
+    reel.addEventListener('scroll', mark, { passive: true });
+    reel.addEventListener('keydown', (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      show(Math.min(shots.length - 1, Math.max(0, current() + step)));
+    });
+    const sized = new ResizeObserver(mark);
+    sized.observe(reel);
+  }
+}
+</script>
+</body>
+</html>
