@@ -95,7 +95,8 @@ footer{background:var(--garnet);color:var(--blush);padding-block:clamp(56px,7vw,
 footer h2{color:var(--white)}
 .tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
 .tools h3{color:var(--white);margin-bottom:6px}
-footer .go{margin-top:40px}
+footer .reach{margin-top:clamp(48px,6vw,72px)}
+footer .go{margin-top:24px}
 
 @media(max-width:900px){
  .hero,.top,.sale{grid-template-columns:minmax(0,1fr)}
@@ -227,7 +228,7 @@ footer .go{margin-top:40px}
 </section>
 </main>
 
-<footer id="contact">
+<footer>
  <div class="wrap">
   <h2>What I work with</h2>
   <div class="tools">
@@ -235,7 +236,8 @@ footer .go{margin-top:40px}
    <div><h3>Services</h3><p>C#, ASP.NET Core, Entity Framework Core, SignalR, Hangfire</p></div>
    <div><h3>Data and testing</h3><p>SQL Server, PostgreSQL, xUnit, Playwright</p></div>
   </div>
-  <p class="go"><a class="btn" href="https://github.com/janahashem25">github.com/janahashem25</a></p>
+  <h2 class="reach" id="contact">Get in touch</h2>
+  <p class="go"><a class="btn" href="https://www.linkedin.com/in/jana-hashem-272433392">LinkedIn</a><a class="btn alt" href="https://github.com/janahashem25">GitHub</a></p>
  </div>
 </footer>
 
